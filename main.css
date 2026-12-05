@@ -5,8 +5,8 @@
 }
 
 ::selection {
-  background-color: #fff; /* Background of selection */
-  color: #000; /* Text color of selection */
+  background-color: #111; /* Background of selection */
+  color: #fff; /* Text color of selection */
 }
 
 /*
@@ -85,7 +85,7 @@ body .wrapper p:nth-child(1) {
   grid-row: 1/auto;
 }
 body .wrapper p:nth-child(2) {
-  grid-column: 6/13;
+  grid-column: 6/12;
   grid-row: 4/auto;
 }
 body .wrapper p:nth-child(3) {
@@ -99,6 +99,35 @@ body .wrapper p:nth-child(4) {
 body .wrapper p:nth-child(5) {
   grid-column: 11/13;
   grid-row: 12/auto;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wrapper p {
+    animation: fade-in 600ms cubic-bezier(0.25, 0.1, 0.25, 1) both;
+  }
+  .wrapper p:nth-child(1) {
+    animation-delay: 400ms;
+  }
+  .wrapper p:nth-child(2) {
+    animation-delay: 620ms;
+  }
+  .wrapper p:nth-child(3) {
+    animation-delay: 840ms;
+  }
+  .wrapper p:nth-child(4) {
+    animation-delay: 1060ms;
+  }
+  .wrapper p:nth-child(5) {
+    animation-delay: 1280ms;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */
