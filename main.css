@@ -1,7 +1,6 @@
 :root {
   --black: rgba(0, 0, 0, 0.99);
   --white: rgba(255, 255, 255, 0.99);
-  --sans: 'Helvetica Neue';
 }
 
 ::selection {
@@ -9,6 +8,10 @@
   color: #fff; /* Text color of selection */
 }
 
+@font-face {
+  font-family: "Scala";
+  src: local("Scala"), url("/fonts/ScalaWeb.woff") format("woff");
+}
 /*
   Josh's Custom CSS Reset
   https://www.joshwcomeau.com/css/custom-css-reset/
@@ -50,13 +53,11 @@ select {
 }
 
 p {
-  font-family: var(--sans);
+  font-family: "Scala";
   text-wrap: pretty;
   font-size: 1.12rem;
-  font-weight: 600;
-  line-height: 1.25;
-  letter-spacing: -0.025em;
-  color: #222;
+  line-height: 1.5;
+  color: #444;
   overflow-wrap: break-word;
 }
 

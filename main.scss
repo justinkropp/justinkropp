@@ -3,12 +3,20 @@
 :root {
     --black: rgba(0, 0, 0, 0.99);
     --white: rgba(255, 255, 255, 0.99);
-    --sans: 'Helvetica Neue';
 }
 
 ::selection {
     background-color: #111; /* Background of selection */
     color: #fff; /* Text color of selection */
+}
+
+// Fonts
+
+@font-face {
+  font-family: "Scala";
+  src:
+    local("Scala"),
+    url("/fonts/ScalaWeb.woff") format("woff");
 }
 
 /*
@@ -54,13 +62,11 @@ select {
 }
 
 p {
-    font-family: var(--sans);
+    font-family: "Scala";
     text-wrap: pretty;
     font-size: 1.12rem;
-    font-weight: 600;
-    line-height: 1.25;
-    letter-spacing: -.025em;
-    color: #222;
+    line-height: 1.5;
+    color: #444;
     overflow-wrap: break-word;
 }
 
